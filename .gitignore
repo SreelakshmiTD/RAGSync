@@ -1,0 +1,23 @@
+# Secrets — NEVER commit these
+.env
+*.env
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+# Delta Lake local data
+data/delta/
+# dbt
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+# Spark
+spark-warehouse/
+derby.log
+metastore_db/
+# Jupyter
+.ipynb_checkpoints/
+# macOS
+.DS_Store

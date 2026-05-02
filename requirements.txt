@@ -1,0 +1,27 @@
+# Core Spark + Delta
+pyspark==3.5.1
+delta-spark==3.2.0
+# Kafka
+kafka-python==2.0.2
+# Vector store
+chromadb==0.5.0
+pinecone-client==3.2.2
+# Embeddings — CPU version for M4
+sentence-transformers==2.7.0
+torch==2.3.0
+# Data loading
+datasets==2.19.0
+huggingface-hub==0.23.0
+pandas==2.1.4
+pyarrow==16.1.0
+# dbt
+dbt-databricks==1.7.0
+# Airflow
+apache-airflow==2.9.1
+apache-airflow-providers-databricks==6.4.0
+# Utilities
+python-dotenv==1.0.1
+requests==2.32.2
+faker==25.2.0
+tqdm==4.66.4
+psycopg2-binary==2.9.9
